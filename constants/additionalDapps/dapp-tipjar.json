@@ -1,0 +1,9 @@
+﻿{
+  "id": "dapp-tipjar",
+  "name": "Lightchain Multi-Chain Tip Jar",
+  "description": "Zero-platform-fee, non-custodial micro-tipping dApp on Lightchain AI Mainnet with QR code sharing, goal bars, and permanent on-chain Top Supporter tracking.",
+  "tags": ["PAYMENTS", "TOOLS", "SOCIAL"],
+  "iconSrc": "/images/dapp-item-logo/tipjar.png",
+  "imageSrc": "/images/dapp-item-thumb/tipjar-thumb.png",
+  "externalUrl": "https://pnr-tipjarhub.netlify.app"
+}
